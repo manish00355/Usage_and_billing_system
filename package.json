@@ -1,0 +1,10 @@
+{
+  "name": "usage-billing-system",
+  "version": "1.0.0",
+  "description": "Backend for a usage and billing system for shared resources - pure Node.js, no external libraries",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js"
+  }
+}
